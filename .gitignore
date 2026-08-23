@@ -1,0 +1,36 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Training data and generated runs are intentionally excluded
+data/
+datasets/
+runs/
+wandb/
+
+# PyTorch checkpoints can contain pickle data and local metadata.
+# The reviewed public release uses the sanitized ONNX file instead.
+*.pt
+*.pth
+
+# Generated predictions
+outputs/
+predictions/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+service-account*.json
+

@@ -1,0 +1,41 @@
+task: detect
+base_model: yolov8n.pt
+dataset: D-Fire
+dataset_url: https://github.com/gaia-solutions-on-demand/DFireDataset
+classes:
+  0: smoke
+  1: fire
+
+training:
+  requested_epochs: 300
+  recorded_epochs: 275
+  patience: 50
+  batch: 16
+  image_size: 640
+  device: 0
+  workers: 4
+  optimizer: auto
+  pretrained: true
+  seed: 0
+  deterministic: true
+  amp: true
+
+best_validation_record:
+  epoch: 225
+  precision: 0.7918
+  recall: 0.7258
+  map50: 0.7849
+  map50_95: 0.4648
+
+evaluation_note: >-
+  D-Fire test/images was configured as the validation split and participated
+  in early stopping. These are validation results, not independent test results.
+
+export:
+  format: onnx
+  opset: 19
+  input_shape: [1, 3, 640, 640]
+  output_shape: [1, 6, 8400]
+  exporter: ultralytics
+  exporter_version: 8.3.243
+

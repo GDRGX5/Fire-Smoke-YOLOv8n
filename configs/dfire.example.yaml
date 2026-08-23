@@ -1,0 +1,16 @@
+# Download D-Fire separately from:
+# https://github.com/gaia-solutions-on-demand/DFireDataset
+# Replace this placeholder with the local dataset directory.
+path: /path/to/DFireDataset
+train: train/images
+val: test/images
+
+nc: 2
+names:
+  0: smoke
+  1: fire
+
+# Historical note: the original experiment used D-Fire's test/images as the
+# validation split. For a new experiment, keep an independent test split that
+# is never used for early stopping or model selection.
+
