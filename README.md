@@ -10,6 +10,7 @@ English summary: A YOLOv8n object detector fine-tuned on D-Fire for smoke and fi
 
 | 項目 | 內容 |
 |---|---|
+| 作者／整理者 | GDRGX5 |
 | 架構 | Ultralytics YOLOv8n detection |
 | 輸入 | `1 × 3 × 640 × 640` RGB image tensor |
 | 輸出 | `1 × 6 × 8400` raw detections |
@@ -86,4 +87,3 @@ Fire-Smoke-YOLOv8n/
 這個模型以 Ultralytics YOLOv8n 權重微調。Ultralytics 官方把 YOLOv8 模型提供於 AGPL-3.0 或 Enterprise 授權下；本公開版本採用 `AGPL-3.0-only`。數據來源、論文及第三方授權詳見 `THIRD_PARTY_NOTICES.md`。
 
 如果你不能符合 AGPL-3.0 的開源要求，請先向合資格人士查詢並考慮 Ultralytics Enterprise License。本 repository 的說明不是法律意見。
-
